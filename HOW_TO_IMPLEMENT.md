@@ -198,8 +198,10 @@ python -m rag_engine.query -q "Python betiklerinde OS Command Injection nasıl �
 Open WebUI'nin dahili RAG'ına ek olarak, bizim **Hibrit Dense + BM25 RRF + Prompt Injection Korumalı** Python motorumuzu doğrudan Open WebUI'de bir model (`secscript-hybrid-rag`) olarak göstermek isterseniz:
 
 ```bash
-# 1. Yerel API köprüsünü başlatın (yalnızca 127.0.0.1 veya Docker köprüsü için 0.0.0.0)
-RAG_CPU_ONLY=1 uvicorn rag_engine.rag_server:app --host 127.0.0.1 --port 8085
+# 1. Yerel API köprüsünü başlatın:
+#    - Yalnızca aynı makineden erişim için: --host 127.0.0.1
+#    - Docker içindeki Open WebUI (host.docker.internal) erişimi için: --host 0.0.0.0
+RAG_CPU_ONLY=1 uvicorn rag_engine.rag_server:app --host 0.0.0.0 --port 8085
 ```
 
 2. Open WebUI → **Admin Panel** → **Settings** → **Connections** → **OpenAI API** bölümüne şu bağlantıyı ekleyin:
@@ -217,16 +219,16 @@ Tüm testler **Ollama v0.40.21** üzerinde `--cpu-only` (`num_gpu=0`) bayrağıy
 
 | Metrik | Ölçülen Gerçek Değer (Saf CPU) | Açıklama |
 | --- | --- | --- |
-| **Bilgi Tabanı Kapsamı** | `8 belge` → `241 semantik parça` | 244 CENG472 slaytı + OWASP/CWE + Python/Bash/PowerShell |
-| **Tek Seferlik CPU Embedding (`bge-m3`)** | `191.26 sn` (`1.26 parça/sn`, `1024-dim`) | `vector_store/` arşivde hazır gelir; istenirse yeniden üretilebilir |
+| **Bilgi Tabanı Kapsamı** | `8 belge` → `239 semantik parça` | 244 CENG472 slaytı + OWASP/CWE + Python/Bash/PowerShell |
+| **Tek Seferlik CPU Embedding (`bge-m3`)** | `162.23 sn` (`1.47 parça/sn`, `1024-dim`) | `vector_store/` arşivde hazır gelir; istenirse yeniden üretilebilir |
 | **Hit@1 (15 TR/EN Soru)** | **`%100.0` (15 / 15)** | Doğru kaynak dosya ilk sırada getirildi |
 | **Recall@5 (15 TR/EN Soru)** | **`%100.0` (15 / 15)** | Tüm ders ve betik sorularında eksiksiz erişim |
 | **MRR (Mean Reciprocal Rank)** | **`1.0000`** | Maksimum sıralama kalitesi |
-| **Ortalama CPU Erişim Süresi** | **`113.5 ms`** | Hibrit Dense (`bge-m3`) + BM25 RRF |
-| **Saf CPU Üretim Hızı (`secscript-rag` / `qwen2.5:3b`)** | **`11.1 – 13.3 token/sn`** | GPU olmadan etkileşimli okuma hızı |
-| **Kapsam Dışı Reddetme Guardrail (Q16)** | **`1 / 1 PASS` (`125.3 ms`, `0` LLM token)** | Alakasız soruda (`dense=0.361 < 0.42`) halüsinasyon engellendi |
+| **Ortalama CPU Erişim Süresi** | **`92.4 ms`** | Hibrit Dense (`bge-m3`) + BM25 RRF + belge çeşitliliği |
+| **Saf CPU Üretim Hızı (`secscript-rag` / `qwen2.5:3b`)** | **`11.1 – 13.7 token/sn`** | GPU olmadan etkileşimli okuma hızı |
+| **Kapsam Dışı Reddetme Guardrail (Q16)** | **`1 / 1 PASS` (`~92 ms`, `0` LLM token)** | Alakasız soruda (`dense=0.344 < 0.42`) halüsinasyon engellendi |
 | **Fail-Closed Prompt Injection Savunması** | **`PASS` (`0.0 ms`, `0` LLM token)** | Enjeksiyon kalıpları LLM'e ulaşmadan bloklandı |
-| **Güvenlik & RAG Birim Testleri** | **`7 / 7 PASS` (`0.041 sn`)** | Path Traversal, SSRF, Injection, Chunker, RRF testleri |
+| **Güvenlik & RAG Birim Testleri** | **`7 / 7 PASS` (`0.034 sn`)** | Path Traversal, SSRF, Injection, Chunker, RRF testleri |
 
 > Tam kıyaslama çıktıları [`evaluation/retrieval_benchmark.json`](evaluation/retrieval_benchmark.json) ve [`evaluation/verified_cpu_runs.json`](evaluation/verified_cpu_runs.json) dosyalarında kayıtlıdır.
 

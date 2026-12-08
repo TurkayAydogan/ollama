@@ -89,12 +89,12 @@ Tüm kıyaslamalar **Ollama v0.40.21** üzerinde `--cpu-only` (`num_gpu=0`) ile 
 
 | Metrik | Sonuç (Saf CPU) |
 | --- | --- |
-| **İndekslenen Bilgi Tabanı** | `8 belge` · `244 ders slaytı + OWASP/Scripting` → **`241 semantik parça`** |
+| **İndekslenen Bilgi Tabanı** | `8 belge` · `244 ders slaytı + OWASP/Scripting` → **`239 semantik parça`** |
 | **Hit@1 (15 TR/EN Soru)** | **`%100.0` (15/15)** |
 | **Recall@5 (15 TR/EN Soru)** | **`%100.0` (15/15)** |
 | **MRR (Mean Reciprocal Rank)** | **`1.0000`** |
-| **Ortalama CPU Erişim Süresi** | **`113.5 ms`** (`bge-m3` + BM25 RRF) |
-| **Saf CPU Üretim Hızı (`secscript-rag` / `qwen2.5:3b`)** | **`11.1 – 13.3 token/sn`** |
+| **Ortalama CPU Erişim Süresi** | **`92.4 ms`** (`bge-m3` + BM25 RRF) |
+| **Saf CPU Üretim Hızı (`secscript-rag` / `qwen2.5:3b`)** | **`11.1 – 13.7 token/sn`** |
 | **Kapsam Dışı Reddetme & Prompt Injection Savunması** | **`PASS` (`0` LLM token harcamasıyla bloklama)** |
 | **Güvenlik & RAG Birim Testleri** | **`7 / 7 PASS`** |
 

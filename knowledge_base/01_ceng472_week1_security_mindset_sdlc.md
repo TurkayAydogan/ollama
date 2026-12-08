@@ -32,35 +32,23 @@
 
 ### Slide 3: 14-Week Course Program
 
-- **Week:** Topic
-- **Focus:** Security Mindset and Secure Coding Foundations
-- CIA, risk, threats, secure SDLC, first secure-code patterns
-- Threat Modeling and Secure Requirements
-- Assets, actors, trust boundaries, abuse cases, risk registers
-- Input Validation and Output Encoding
-- Allow-lists, canonicalization, injection prevention, encoding contexts
-- Authentication and Session Security
-- Passwords, MFA, tokens, sessions, account lifecycle
-- Authorization and Access Control
-- Least privilege, RBAC/ABAC, object-level authorization
-- Data Protection and Cryptography Basics
-- Hashing, encryption, key management, crypto misuse
-- Secure Database Access
-- Parameterized queries, ORM risks, transactions, database least privilege
-- Web and API Security Essentials
-- HTTP, cookies, CORS, CSRF, rate limiting, error handling
-- Secure Client and Mobile Considerations
-- Local storage, permissions, API keys, platform trust boundaries
-- Secure Configuration and Secrets
-- Environment configuration, dependency risk, supply-chain basics
-- Logging, Monitoring, and Incident Readiness
-- Useful logs, privacy in logs, detection, response workflows
-- Secure Testing and Code Review
-- SAST, DAST, fuzzing concepts, review checklists, test automation
-- Project Hardening Workshop
-- Threat model review, security backlog, remediation, presentation prep
-- Project Presentations and Course Review
-- Demos, design defense, lessons learned, final assessment
+| Week | Topic | Focus |
+| --- | --- | --- |
+| 1 | Security Mindset and Secure Coding Foundations | CIA, risk, threats, secure SDLC, first secure-code patterns |
+| 2 | Threat Modeling and Secure Requirements | Assets, actors, trust boundaries, abuse cases, risk registers |
+| 3 | Input Validation and Output Encoding | Allow-lists, canonicalization, injection prevention, encoding contexts |
+| 4 | Authentication and Session Security | Passwords, MFA, tokens, sessions, account lifecycle |
+| 5 | Authorization and Access Control | Least privilege, RBAC/ABAC, object-level authorization |
+| 6 | Data Protection and Cryptography Basics | Hashing, encryption, key management, crypto misuse |
+| 7 | Secure Database Access | Parameterized queries, ORM risks, transactions, database least privilege |
+| 8 | Web and API Security Essentials | HTTP, cookies, CORS, CSRF, rate limiting, error handling |
+| 9 | Secure Client and Mobile Considerations | Local storage, permissions, API keys, platform trust boundaries |
+| 10 | Secure Configuration and Secrets | Environment configuration, dependency risk, supply-chain basics |
+| 11 | Logging, Monitoring, and Incident Readiness | Useful logs, privacy in logs, detection, response workflows |
+| 12 | Secure Testing and Code Review | SAST, DAST, fuzzing concepts, review checklists, test automation |
+| 13 | Project Hardening Workshop | Threat model review, security backlog, remediation, presentation prep |
+| 14 | Project Presentations and Course Review | Demos, design defense, lessons learned, final assessment |
+
 - Course principle: security is taught as a software-engineering discipline - design choices, implementation habits, verification, documentation, and trade-off reasoning.
 
 ### Slide 4: Assessment and Week 1 Roadmap

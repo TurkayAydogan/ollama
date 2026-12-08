@@ -26,6 +26,7 @@ class TestSecurityBoundaries(unittest.TestCase):
     def test_ssrf_blocks_external_and_metadata_hosts(self) -> None:
         self.assertEqual(validate_ollama_url("http://127.0.0.1:11434/"), "http://127.0.0.1:11434")
         self.assertEqual(validate_ollama_url("http://host.docker.internal:11434"), "http://host.docker.internal:11434")
+        self.assertEqual(validate_ollama_url("http://172.28.16.1:11434"), "http://172.28.16.1:11434")
         for bad in [
             "http://169.254.169.254/latest/meta-data",
             "https://evil.example.com:11434",

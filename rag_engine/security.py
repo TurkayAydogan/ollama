@@ -12,6 +12,7 @@ Implements CENG472 Secure Coding defenses:
 from __future__ import annotations
 
 import hashlib
+import ipaddress
 import re
 import unicodedata
 from pathlib import Path
@@ -46,17 +47,27 @@ def normalize_text(text: str) -> str:
 
 
 def validate_ollama_url(url: str) -> str:
-    """Validate Ollama base URL against strict scheme and local/container host allow-list."""
+    """
+    Validate Ollama base URL against SSRF (CWE-918).
+    Allows loopback, Docker host aliases, and private RFC1918 WSL2 bridge IPs
+    while strictly blocking cloud metadata (169.254.0.0/16) and public internet hosts.
+    """
     parsed = urlparse(url.strip())
     if parsed.scheme not in ("http", "https"):
         raise ValueError(f"Unsupported URL scheme for Ollama endpoint: {parsed.scheme!r}")
     host = (parsed.hostname or "").lower()
-    if host not in ALLOWED_OLLAMA_HOSTS:
-        raise ValueError(
-            f"Blocked non-local Ollama host {host!r} (SSRF protection). "
-            f"Allowed hosts: {sorted(ALLOWED_OLLAMA_HOSTS)}"
-        )
-    return url.rstrip("/")
+    if host in ALLOWED_OLLAMA_HOSTS:
+        return url.rstrip("/")
+    try:
+        ip = ipaddress.ip_address(host)
+        if ip.is_loopback or (ip.is_private and not ip.is_link_local and not ip.is_multicast):
+            return url.rstrip("/")
+    except ValueError:
+        pass
+    raise ValueError(
+        f"Blocked untrusted Ollama host {host!r} (SSRF protection). "
+        f"Allowed: loopback, private WSL/Docker bridge IPs, or {sorted(ALLOWED_OLLAMA_HOSTS)}"
+    )
 
 
 def validate_kb_file(base_dir: Path, candidate: Path, allowed_ext: tuple[str, ...], max_bytes: int) -> Path:

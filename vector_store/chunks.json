@@ -23,20 +23,11 @@
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Overview",
     "subsection": "Slide 3: 14-Week Course Program",
-    "text": "[Document: CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program) | Section: Overview | Topic: Slide 3: 14-Week Course Program]\n### Slide 3: 14-Week Course Program\n- **Week:** Topic\n- **Focus:** Security Mindset and Secure Coding Foundations\n- CIA, risk, threats, secure SDLC, first secure-code patterns\n- Threat Modeling and Secure Requirements\n- Assets, actors, trust boundaries, abuse cases, risk registers\n- Input Validation and Output Encoding\n- Allow-lists, canonicalization, injection prevention, encoding contexts\n- Authentication and Session Security\n- Passwords, MFA, tokens, sessions, account lifecycle\n- Authorization and Access Control\n- Least privilege, RBAC/ABAC, object-level authorization\n- Data Protection and Cryptography Basics\n- Hashing, encryption, key management, crypto misuse\n- Secure Database Access\n- Parameterized queries, ORM risks, transactions, database least privilege\n- Web and API Security Essentials\n- HTTP, cookies, CORS, CSRF, rate limiting, error handling\n- Secure Client and Mobile Considerations\n- Local storage, permissions, API keys, platform trust boundaries\n- Secure Configuration and Secrets\n- Environment configuration, dependency risk, supply-chain basics\n- Logging, Monitoring, and Incident Readiness\n- Useful logs, privacy in logs, detection, response workflows\n- Secure Testing and Code Review\n- SAST, DAST, fuzzing concepts, review checklists, test automation\n- Project Hardening Workshop\n- Threat model review, security backlog, remediation, presentation prep\n- Project Presentations and Course Review\n- Demos, design defense, lessons learned, final assessment",
-    "char_count": 1636
+    "text": "[Document: CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program) | Section: Overview | Topic: Slide 3: 14-Week Course Program]\n### Slide 3: 14-Week Course Program\n| Week | Topic | Focus |\n| --- | --- | --- |\n| 1 | Security Mindset and Secure Coding Foundations | CIA, risk, threats, secure SDLC, first secure-code patterns |\n| 2 | Threat Modeling and Secure Requirements | Assets, actors, trust boundaries, abuse cases, risk registers |\n| 3 | Input Validation and Output Encoding | Allow-lists, canonicalization, injection prevention, encoding contexts |\n| 4 | Authentication and Session Security | Passwords, MFA, tokens, sessions, account lifecycle |\n| 5 | Authorization and Access Control | Least privilege, RBAC/ABAC, object-level authorization |\n| 6 | Data Protection and Cryptography Basics | Hashing, encryption, key management, crypto misuse |\n| 7 | Secure Database Access | Parameterized queries, ORM risks, transactions, database least privilege |\n| 8 | Web and API Security Essentials | HTTP, cookies, CORS, CSRF, rate limiting, error handling |\n| 9 | Secure Client and Mobile Considerations | Local storage, permissions, API keys, platform trust boundaries |\n| 10 | Secure Configuration and Secrets | Environment configuration, dependency risk, supply-chain basics |\n| 11 | Logging, Monitoring, and Incident Readiness | Useful logs, privacy in logs, detection, response workflows |\n| 12 | Secure Testing and Code Review | SAST, DAST, fuzzing concepts, review checklists, test automation |\n| 13 | Project Hardening Workshop | Threat model review, security backlog, remediation, presentation prep |\n| 14 | Project Presentations and Course Review | Demos, design defense, lessons learned, final assessment |\n\n- Course principle: security is taught as a software-engineering discipline - design choices, implementation habits, verification, documentation, and trade-off reasoning.",
+    "char_count": 1913
   },
   {
     "chunk_id": "01_ceng472_week1_security_mindset_sdlc#004",
-    "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
-    "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
-    "section": "Overview",
-    "subsection": "Slide 3: 14-Week Course Program",
-    "text": "[Document: CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program) | Section: Overview | Topic: Slide 3: 14-Week Course Program]\norkshop\n- Threat model review, security backlog, remediation, presentation prep\n- Project Presentations and Course Review\n- Demos, design defense, lessons learned, final assessment\n- Course principle: security is taught as a software-engineering discipline - design choices, implementation habits, verification, documentation, and trade-off reasoning.",
-    "char_count": 503
-  },
-  {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#005",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Overview",
@@ -45,7 +36,7 @@
     "char_count": 1130
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#006",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#005",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -54,7 +45,7 @@
     "char_count": 1037
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#007",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#006",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -63,7 +54,7 @@
     "char_count": 677
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#008",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#007",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -72,7 +63,7 @@
     "char_count": 1038
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#009",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#008",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -81,7 +72,7 @@
     "char_count": 701
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#010",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#009",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -90,7 +81,7 @@
     "char_count": 832
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#011",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#010",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -99,7 +90,7 @@
     "char_count": 775
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#012",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#011",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -108,7 +99,7 @@
     "char_count": 750
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#013",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#012",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -117,7 +108,7 @@
     "char_count": 932
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#014",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#013",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -126,7 +117,7 @@
     "char_count": 740
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#015",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#014",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Week 1: Security Mindset (Slide 5)",
@@ -135,7 +126,7 @@
     "char_count": 884
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#016",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#015",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -144,7 +135,7 @@
     "char_count": 866
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#017",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#016",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -153,7 +144,7 @@
     "char_count": 710
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#018",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#017",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -162,7 +153,7 @@
     "char_count": 863
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#019",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#018",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -171,7 +162,7 @@
     "char_count": 850
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#020",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#019",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -180,7 +171,7 @@
     "char_count": 797
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#021",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#020",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -189,7 +180,7 @@
     "char_count": 1329
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#022",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#021",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -198,7 +189,7 @@
     "char_count": 792
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#023",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#022",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Software Development Lifecycle (Slide 16)",
@@ -207,7 +198,7 @@
     "char_count": 765
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#024",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#023",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -216,7 +207,7 @@
     "char_count": 1292
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#025",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#024",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -225,7 +216,7 @@
     "char_count": 876
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#026",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#025",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -234,7 +225,7 @@
     "char_count": 769
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#027",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#026",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -243,7 +234,7 @@
     "char_count": 825
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#028",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#027",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -252,7 +243,7 @@
     "char_count": 828
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#029",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#028",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -261,7 +252,7 @@
     "char_count": 666
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#030",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#029",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -270,7 +261,7 @@
     "char_count": 1044
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#031",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#030",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Threat Modeling Fundamentals (Slide 26)",
@@ -279,7 +270,7 @@
     "char_count": 720
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#032",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#031",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -288,7 +279,7 @@
     "char_count": 1182
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#033",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#032",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -297,7 +288,7 @@
     "char_count": 887
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#034",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#033",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -306,7 +297,7 @@
     "char_count": 836
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#035",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#034",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -315,7 +306,7 @@
     "char_count": 744
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#036",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#035",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -324,7 +315,7 @@
     "char_count": 769
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#037",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#036",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -333,7 +324,7 @@
     "char_count": 813
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#038",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#037",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -342,7 +333,7 @@
     "char_count": 770
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#039",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#038",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -351,7 +342,7 @@
     "char_count": 765
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#040",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#039",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -360,7 +351,7 @@
     "char_count": 811
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#041",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#040",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -369,7 +360,7 @@
     "char_count": 840
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#042",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#041",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Common Vulnerability Classes (Slide 36)",
@@ -378,7 +369,7 @@
     "char_count": 749
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#043",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#042",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -387,7 +378,7 @@
     "char_count": 838
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#044",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#043",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -396,7 +387,7 @@
     "char_count": 836
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#045",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#044",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -405,7 +396,7 @@
     "char_count": 817
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#046",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#045",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -414,7 +405,7 @@
     "char_count": 777
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#047",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#046",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -423,7 +414,7 @@
     "char_count": 740
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#048",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#047",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -432,7 +423,7 @@
     "char_count": 746
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#049",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#048",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -441,7 +432,7 @@
     "char_count": 756
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#050",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#049",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -450,7 +441,7 @@
     "char_count": 803
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#051",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#050",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -459,7 +450,7 @@
     "char_count": 1288
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#052",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#051",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Secure Coding Fundamentals (Slide 48)",
@@ -468,7 +459,7 @@
     "char_count": 632
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#053",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#052",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Information Security Concepts for Developers (Slide 60)",
@@ -477,7 +468,7 @@
     "char_count": 981
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#054",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#053",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Information Security Concepts for Developers (Slide 60)",
@@ -486,7 +477,7 @@
     "char_count": 791
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#055",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#054",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Information Security Concepts for Developers (Slide 60)",
@@ -495,7 +486,7 @@
     "char_count": 799
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#056",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#055",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Information Security Concepts for Developers (Slide 60)",
@@ -504,7 +495,7 @@
     "char_count": 1232
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#057",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#056",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Information Security Concepts for Developers (Slide 60)",
@@ -513,7 +504,7 @@
     "char_count": 982
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#058",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#057",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Information Security Concepts for Developers (Slide 60)",
@@ -522,7 +513,7 @@
     "char_count": 744
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#059",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#058",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Developer Tooling and Verification (Slide 68)",
@@ -531,7 +522,7 @@
     "char_count": 903
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#060",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#059",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Developer Tooling and Verification (Slide 68)",
@@ -540,7 +531,7 @@
     "char_count": 855
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#061",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#060",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Developer Tooling and Verification (Slide 68)",
@@ -549,7 +540,7 @@
     "char_count": 1326
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#062",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#061",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Developer Tooling and Verification (Slide 68)",
@@ -558,7 +549,7 @@
     "char_count": 737
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#063",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#062",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Developer Tooling and Verification (Slide 68)",
@@ -567,7 +558,7 @@
     "char_count": 858
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#064",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#063",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Developer Tooling and Verification (Slide 68)",
@@ -576,7 +567,7 @@
     "char_count": 784
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#065",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#064",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Hands-on Week 1 Lab Preview (Slide 76)",
@@ -585,7 +576,7 @@
     "char_count": 1302
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#066",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#065",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Hands-on Week 1 Lab Preview (Slide 76)",
@@ -594,7 +585,7 @@
     "char_count": 1304
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#067",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#066",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Hands-on Week 1 Lab Preview (Slide 76)",
@@ -603,7 +594,7 @@
     "char_count": 1338
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#068",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#067",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: Hands-on Week 1 Lab Preview (Slide 76)",
@@ -612,7 +603,7 @@
     "char_count": 617
   },
   {
-    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#069",
+    "chunk_id": "01_ceng472_week1_security_mindset_sdlc#068",
     "source_file": "01_ceng472_week1_security_mindset_sdlc.md",
     "doc_title": "CENG472 Week 1 — Security Mindset, Secure SDLC & Foundations (14-Week Program)",
     "section": "Section: End of Week 1 (Slide 84)",
@@ -2011,21 +2002,30 @@
     "source_file": "07_scripting_languages_bash_powershell_security.md",
     "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
     "section": "1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL)",
-    "subsection": "1.2 Always Double-Quote Variable Expansions & Use `--` | 1.3 Never Use `eval` or Unvalidated `curl | bash`",
-    "text": "[Document: Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security | Section: 1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL) | Topic: 1.2 Always Double-Quote Variable Expansions & Use `--` | 1.3 Never Use `eval` or Unvalidated `curl | bash`]\n### 1.2 Always Double-Quote Variable Expansions & Use `--`\nUnquoted variables undergo **word splitting** and **pathname glob expansion (`*`, `?`, `[...]`)**, allowing spaces or metacharacters to inject unintended arguments or paths.\n\n```bash\n# VULNERABLE: word splitting & argument injection if $user_file is \"-rf /\" or \"a b.txt\"\nrm $user_file\ngrep $pattern $file\n\n# SECURE: double-quoted expansions + \"--\" end-of-options delimiter\nrm -- \"$user_file\"\ngrep -F -- \"$pattern\" \"$file\"\n```\n\n### 1.3 Never Use `eval` or Unvalidated `curl | bash`\n- **`eval` (CWE-78):** Executing dynamically constructed strings with `eval` lets metacharacters (`;`, `$(...)`, `` `...` ``, `|`) execute arbitrary shell commands. Use Bash arrays (`cmd=(curl -fsSL \"$url\"); \"${cmd[@]}\"`) instead of strings + `eval`.\n- **Supply Chain Safety (`curl | bash`):** Piping remote scripts directly into `bash` bypasses inspection and integrity checks. Download the script, inspect it or verify its SHA-256 checksum (`sha256sum -c`), and then execute it.",
-    "char_count": 1288
+    "subsection": "1.2 Always Double-Quote Variable Expansions (Değişken Tırnaklama) & Use `--`",
+    "text": "[Document: Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security | Section: 1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL) | Topic: 1.2 Always Double-Quote Variable Expansions (Değişken Tırnaklama) & Use `--`]\n### 1.2 Always Double-Quote Variable Expansions (Değişken Tırnaklama) & Use `--`\nUnquoted variables undergo **word splitting** (kelime bölünmesi) and **pathname glob expansion (`*`, `?`, `[...]`)** (joker karakter genişlemesi), allowing spaces or metacharacters to inject unintended arguments or paths. Bash betiklerinde değişkenleri her zaman çift tırnak (`\"$var\"`) içine almak ve seçeneklerden sonra `--` sonlandırıcısı kullanmak komut ve argüman enjeksiyonunu önlemek için zorunludur.\n\n```bash\n# VULNERABLE: word splitting & argument injection if $user_file is \"-rf /\" or \"a b.txt\"\nrm $user_file\ngrep $pattern $file\n\n# SECURE: double-quoted expansions + \"--\" end-of-options delimiter\nrm -- \"$user_file\"\ngrep -F -- \"$pattern\" \"$file\"\n```",
+    "char_count": 977
   },
   {
     "chunk_id": "07_scripting_languages_bash_powershell_security#004",
     "source_file": "07_scripting_languages_bash_powershell_security.md",
     "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
     "section": "1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL)",
-    "subsection": "1.4 Race-Free Temporary Files & Signal Traps (`mktemp` + `trap`) | 1.5 Secrets Handling in Bash",
-    "text": "[Document: Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security | Section: 1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL) | Topic: 1.4 Race-Free Temporary Files & Signal Traps (`mktemp` + `trap`) | 1.5 Secrets Handling in Bash]\n### 1.4 Race-Free Temporary Files & Signal Traps (`mktemp` + `trap`)\nNever hardcode predictable temporary paths like `/tmp/myapp.tmp` — local attackers can pre-create symlinks (**CWE-377 / Symlink Attack**).\n\n```bash\nTMP_DIR=\"$(mktemp -d)\"\nchmod 700 \"$TMP_DIR\"\ncleanup() {\n    rm -rf -- \"$TMP_DIR\"\n}\ntrap cleanup EXIT INT TERM\n```\n\n### 1.5 Secrets Handling in Bash\n- Never pass passwords or API tokens as command-line arguments (`curl -H \"Authorization: Bearer $TOKEN\"` or `mysql -pSECRET`), because command lines are visible to all local users via `ps aux` and `/proc/<pid>/cmdline`!\n- Pass secrets via `stdin`, restricted `0600` files, or curl's `--config -` / `@-` mechanism, and never `set -x` (`xtrace`) while secrets are in variables.\n- Run **ShellCheck** (`shellcheck script.sh`) in CI to automatically detect unquoted variables, word splitting, and unsafe idioms.\n\n---",
-    "char_count": 1133
+    "subsection": "1.3 Never Use `eval` or Unvalidated `curl | bash` | 1.4 Race-Free Temporary Files & Signal Traps (`mktemp` + `trap`)",
+    "text": "[Document: Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security | Section: 1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL) | Topic: 1.3 Never Use `eval` or Unvalidated `curl | bash` | 1.4 Race-Free Temporary Files & Signal Traps (`mktemp` + `trap`)]\n### 1.3 Never Use `eval` or Unvalidated `curl | bash`\n- **`eval` (CWE-78):** Executing dynamically constructed strings with `eval` lets metacharacters (`;`, `$(...)`, `` `...` ``, `|`) execute arbitrary shell commands. Use Bash arrays (`cmd=(curl -fsSL \"$url\"); \"${cmd[@]}\"`) instead of strings + `eval`.\n- **Supply Chain Safety (`curl | bash`):** Piping remote scripts directly into `bash` bypasses inspection and integrity checks. Download the script, inspect it or verify its SHA-256 checksum (`sha256sum -c`), and then execute it.\n\n### 1.4 Race-Free Temporary Files & Signal Traps (`mktemp` + `trap`)\nNever hardcode predictable temporary paths like `/tmp/myapp.tmp` — local attackers can pre-create symlinks (**CWE-377 / Symlink Attack**).\n\n```bash\nTMP_DIR=\"$(mktemp -d)\"\nchmod 700 \"$TMP_DIR\"\ncleanup() {\n    rm -rf -- \"$TMP_DIR\"\n}\ntrap cleanup EXIT INT TERM\n```",
+    "char_count": 1144
   },
   {
     "chunk_id": "07_scripting_languages_bash_powershell_security#005",
+    "source_file": "07_scripting_languages_bash_powershell_security.md",
+    "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
+    "section": "1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL)",
+    "subsection": "1.5 Secrets Handling in Bash",
+    "text": "[Document: Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security | Section: 1. Secure Bash & Shell Scripting (Linux / Ubuntu WSL) | Topic: 1.5 Secrets Handling in Bash]\n### 1.5 Secrets Handling in Bash\n- Never pass passwords or API tokens as command-line arguments (`curl -H \"Authorization: Bearer $TOKEN\"` or `mysql -pSECRET`), because command lines are visible to all local users via `ps aux` and `/proc/<pid>/cmdline`!\n- Pass secrets via `stdin`, restricted `0600` files, or curl's `--config -` / `@-` mechanism, and never `set -x` (`xtrace`) while secrets are in variables.\n- Run **ShellCheck** (`shellcheck script.sh`) in CI to automatically detect unquoted variables, word splitting, and unsafe idioms.\n\n---",
+    "char_count": 734
+  },
+  {
+    "chunk_id": "07_scripting_languages_bash_powershell_security#006",
     "source_file": "07_scripting_languages_bash_powershell_security.md",
     "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
     "section": "2. Secure PowerShell Scripting (Windows & Cross-Platform)",
@@ -2034,7 +2034,7 @@
     "char_count": 1138
   },
   {
-    "chunk_id": "07_scripting_languages_bash_powershell_security#006",
+    "chunk_id": "07_scripting_languages_bash_powershell_security#007",
     "source_file": "07_scripting_languages_bash_powershell_security.md",
     "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
     "section": "2. Secure PowerShell Scripting (Windows & Cross-Platform)",
@@ -2043,7 +2043,7 @@
     "char_count": 775
   },
   {
-    "chunk_id": "07_scripting_languages_bash_powershell_security#007",
+    "chunk_id": "07_scripting_languages_bash_powershell_security#008",
     "source_file": "07_scripting_languages_bash_powershell_security.md",
     "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
     "section": "2. Secure PowerShell Scripting (Windows & Cross-Platform)",
@@ -2052,7 +2052,7 @@
     "char_count": 943
   },
   {
-    "chunk_id": "07_scripting_languages_bash_powershell_security#008",
+    "chunk_id": "07_scripting_languages_bash_powershell_security#009",
     "source_file": "07_scripting_languages_bash_powershell_security.md",
     "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
     "section": "2. Secure PowerShell Scripting (Windows & Cross-Platform)",
@@ -2061,7 +2061,7 @@
     "char_count": 710
   },
   {
-    "chunk_id": "07_scripting_languages_bash_powershell_security#009",
+    "chunk_id": "07_scripting_languages_bash_powershell_security#010",
     "source_file": "07_scripting_languages_bash_powershell_security.md",
     "doc_title": "Secure Scripting Languages Guide — Bash (Ubuntu/WSL) & PowerShell Security",
     "section": "3. Secure WSL & Docker Scripting Practices",
@@ -2093,8 +2093,8 @@
     "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
     "section": "2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?",
     "subsection": "",
-    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?]\nIn CPU-only environments (laptops, standard Linux/WSL servers, classroom grading machines without dedicated GPUs), token generation throughput is strictly limited by system RAM bandwidth and parameter count:",
-    "char_count": 377
+    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?]\nIn CPU-only environments (laptops, standard Linux/WSL servers, classroom grading machines without dedicated GPUs), token generation throughput is strictly limited by system RAM bandwidth and parameter count:\n\n- **Why NOT 27B models (`gemma2:27b`, `qwen2.5:32b`, etc.)?** A 27B Q4 model requires ~16–20 GB of RAM just for weights plus KV-cache overhead, and runs at < 1–3 tokens/sec on typical CPUs, causing timeouts in interactive Open WebUI sessions.\n- **Why NOT Codex / Code-Completion-Only models?** Pure code-completion models are fine-tuned for fill-in-the-middle code autocomplete rather than grounded instruction following, Turkish/English conceptual explanation, threat modeling reasoning, and RAG context citation.\n- **Why `qwen2.5:3b` (Generator) + `bge-m3` / `nomic-embed-text` (Embedder)?**\n  - **`qwen2.5:3b` (~1.9 GB Q4_K_M):** Compact 3-billion-parameter instruction-tuned model that fits easily in ~2.5–3.5 GB RAM, achieves interactive CPU speeds, exhibits low hallucination on grounded RAG synthesis, and supports both **Turkish and English** technical discourse cleanly.\n  - **`bge-m3` (~1.2 GB, 1024-dim, 8192-token context):** State-of-the-art multilingual embedding model (100+ languages) enabling **cross-lingual retrieval** — a Turkish question (e.g., *\"STRIDE tehdit modellemesi nedir?\"*) accurately retrieves English CENG472 lecture slides (*\"Threat Enumeration with STRIDE\"*).\n  - **`nomic-embed-text` (~274 MB, 768-dim, 8192-token context):** Ultra-fast lightweight fallback embedder for low-RAM CPU machines when primarily querying in English.\n  - **Hybrid Retrieval (Dense Cosine + BM25 Lexical + Reciprocal Rank Fusion):** Combining semantic embeddings with exact keyword matching (BM25) ensures acronyms and identifiers like `CWE-89`, `OWASP A01`, `NIST SSDF`, `set -euo pipefail`, or `Slide 62` achieve near-100% retrieval precision even with a compact 3B generator!",
+    "char_count": 2068
   },
   {
     "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#004",
@@ -2102,29 +2102,11 @@
     "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
     "section": "2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?",
     "subsection": "",
-    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?]\n- **Why NOT 27B models (`gemma2:27b`, `qwen2.5:32b`, etc.)?** A 27B Q4 model requires ~16–20 GB of RAM just for weights plus KV-cache overhead, and runs at < 1–3 tokens/sec on typical CPUs, causing timeouts in interactive Open WebUI sessions.\n- **Why NOT Codex / Code-Completion-Only models?** Pure code-completion models are fine-tuned for fill-in-the-middle code autocomplete rather than grounded instruction following, Turkish/English conceptual explanation, threat modeling reasoning, and RAG context citation.\n- **Why `qwen2.5:3b` (Generator) + `bge-m3` / `nomic-embed-text` (Embedder)?**\n  - **`qwen2.5:3b` (~1.9 GB Q4_K_M):** Compact 3-billion-parameter instruction-tuned model that fits easily in ~2.5–3.5 GB RAM, achieves interactive CPU speeds, exhibits low hallucination on grounded RAG synthesis, and supports both **Turkish and English** technical discourse cleanly.\n  - **`bge-m3` (~1.2 GB, 1024-dim, 8192-token context):** State-of-the-art multilingual embedding model (100+ languages) enabling **cross-lingual retrieval** — a Turkish question (e.g., *\"STRIDE tehdit modellemesi nedir?\"*) accurately retrieves English CENG472 lecture slides (*\"Threat Enumeration with STRIDE\"*).\n  - **`nomic-embed-text` (~274 MB, 768-dim, 8192-token context):** Ultra-fast lightweight fallback embedder for low-RAM CPU machines when primarily querying in English.",
-    "char_count": 1532
+    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?]\nensures acronyms and identifiers like `CWE-89`, `OWASP A01`, `NIST SSDF`, `set -euo pipefail`, or `Slide 62` achieve near-100% retrieval precision even with a compact 3B generator!\n\n---",
+    "char_count": 355
   },
   {
     "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#005",
-    "source_file": "08_secure_rag_prompt_injection_ollama_patterns.md",
-    "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
-    "section": "2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?",
-    "subsection": "",
-    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?]\nSTRIDE\"*).\n  - **`nomic-embed-text` (~274 MB, 768-dim, 8192-token context):** Ultra-fast lightweight fallback embedder for low-RAM CPU machines when primarily querying in English.\n  - **Hybrid Retrieval (Dense Cosine + BM25 Lexical + Reciprocal Rank Fusion):** Combining semantic embeddings with exact keyword matching (BM25) ensures acronyms and identifiers like `CWE-89`, `OWASP A01`, `NIST SSDF`, `set -euo pipefail`, or `Slide 62` achieve near-100% retrieval precision even with a compact 3B generator!",
-    "char_count": 676
-  },
-  {
-    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#006",
-    "source_file": "08_secure_rag_prompt_injection_ollama_patterns.md",
-    "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
-    "section": "2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?",
-    "subsection": "",
-    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 2. Why Lightweight CPU-Optimized Models Instead of 27B or Codex Models?]\n---",
-    "char_count": 173
-  },
-  {
-    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#007",
     "source_file": "08_secure_rag_prompt_injection_ollama_patterns.md",
     "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
     "section": "3. Prompt Injection & Indirect RAG Poisoning Defenses",
@@ -2133,7 +2115,7 @@
     "char_count": 671
   },
   {
-    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#008",
+    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#006",
     "source_file": "08_secure_rag_prompt_injection_ollama_patterns.md",
     "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
     "section": "3. Prompt Injection & Indirect RAG Poisoning Defenses",
@@ -2142,7 +2124,7 @@
     "char_count": 1048
   },
   {
-    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#009",
+    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#007",
     "source_file": "08_secure_rag_prompt_injection_ollama_patterns.md",
     "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
     "section": "4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)",
@@ -2151,21 +2133,21 @@
     "char_count": 299
   },
   {
-    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#010",
+    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#008",
     "source_file": "08_secure_rag_prompt_injection_ollama_patterns.md",
     "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
     "section": "4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)",
     "subsection": "",
-    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)]\n- **Tehdit Modellemesi / Threat Modeling:** Varlıklar (assets), aktörler (actors), güven sınırları (trust boundaries), veri akış diyagramı (DFD), STRIDE (Spoofing/Kimlik Taklidi, Tampering/Veri Kurcalama, Repudiation/İnkâr, Information Disclosure/Bilgi İfşası, Denial of Service/Hizmet Engelleme, Elevation of Privilege/Yetki Yükseltme), kötüye kullanım senaryoları (abuse cases), saldırı ağaçları (attack trees), risk kaydı (risk register).\n- **Güvenli Tasarım İlkeleri / Secure Design Principles:** Derinlemesine savunma (defense in depth), en az yetki ilkesi (principle of least privilege), güvenli varsayılanlar (secure defaults), hata durumunda güvenli kapanma (fail secure / fail closed), tam aracılık / her erişimde yetkilendirme (complete mediation), gizlilik odaklı tasarım (privacy by design).\n- **Girdi Doğrulama ve Çıktı Kodlama / Input Validation & Output Encoding:** Beyaz liste (allow-list), kara liste (deny-list), sözdizimsel doğrulama (syntactic validation), anlamsal doğrulama (semantic validation), kanonikleştirme (canonicalization), toplu atama (mass assignment), parametreli sorgu (SQL parameterization), yol geçişi (path traversal), çapraz site betikleme (XSS), içerik güvenlik politikası (CSP).",
-    "char_count": 1401
+    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)]\n- **Tehdit Modellemesi / Threat Modeling:** Varlıklar (assets), aktörler (actors), güven sınırları (trust boundaries), veri akış diyagramı (DFD), STRIDE (Spoofing/Kimlik Taklidi, Tampering/Veri Kurcalama, Repudiation/İnkâr, Information Disclosure/Bilgi İfşası, Denial of Service/Hizmet Engelleme, Elevation of Privilege/Yetki Yükseltme), kötüye kullanım senaryoları (abuse cases), saldırı ağaçları (attack trees), risk kaydı (risk register).\n- **Güvenli Tasarım İlkeleri / Secure Design Principles:** Derinlemesine savunma (defense in depth), en az yetki ilkesi (principle of least privilege), güvenli varsayılanlar (secure defaults), hata durumunda güvenli kapanma (fail secure / fail closed), tam aracılık / her erişimde yetkilendirme (complete mediation), gizlilik odaklı tasarım (privacy by design).\n- **Girdi Doğrulama ve Çıktı Kodlama / Input Validation & Output Encoding:** Beyaz liste (allow-list), kara liste (deny-list), sözdizimsel doğrulama (syntactic validation), anlamsal doğrulama (semantic validation), kanonikleştirme (canonicalization), toplu atama (mass assignment), parametreli sorgu (SQL parameterization), yol geçişi (path traversal), çapraz site betikleme (XSS), içerik güvenlik politikası (CSP).\n- **Kimlik Doğrulama ve Yetkilendirme / Authentication & Authorization:** Çok faktörlü kimlik doğrulama (MFA), geçiş anahtarları (Passkeys / WebAuthn), rol tabanlı erişim kontrolü (RBAC), nitelik tabanlı erişim kontrolü (ABAC), nesne düzeyi yetkilendirme (IDOR / BOLA), sıfır güven mimarisi (Zero Trust Architecture).",
+    "char_count": 1719
   },
   {
-    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#011",
+    "chunk_id": "08_secure_rag_prompt_injection_ollama_patterns#009",
     "source_file": "08_secure_rag_prompt_injection_ollama_patterns.md",
     "doc_title": "Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide",
     "section": "4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)",
     "subsection": "",
-    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)]\nonicalization), toplu atama (mass assignment), parametreli sorgu (SQL parameterization), yol geçişi (path traversal), çapraz site betikleme (XSS), içerik güvenlik politikası (CSP).\n- **Kimlik Doğrulama ve Yetkilendirme / Authentication & Authorization:** Çok faktörlü kimlik doğrulama (MFA), geçiş anahtarları (Passkeys / WebAuthn), rol tabanlı erişim kontrolü (RBAC), nitelik tabanlı erişim kontrolü (ABAC), nesne düzeyi yetkilendirme (IDOR / BOLA), sıfır güven mimarisi (Zero Trust Architecture).\n- **Yazılım Tedarik Zinciri ve Doğrulama / Supply Chain & Assurance:** Yazılım malzeme listesi (SBOM), tekrarlanabilir derlemeler (reproducible builds), kod olarak politika (Policy as Code), statik analiz (SAST), dinamik test (DAST), gizli anahtar yönetimi (secrets management), kuantum sonrası kriptografi (Post-Quantum Cryptography / PQC), kriptografik çeviklik (cryptographic agility).\n- **Güvenli Betik Yazımı / Secure Scripting:** Komut enjeksiyonu (OS command injection, `subprocess.run` ile `shell=False`), Bash sıkı modu (`set -euo pipefail`), değişken tırnaklama (variable quoting), güvenli geçici dosya (`mktemp`, `tempfile`), PowerShell `Invoke-Expression` riski, güvenli serileştirme (`json`, `yaml.safe_load`, `pickle` tehlikesi).",
-    "char_count": 1424
+    "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)]\ns / WebAuthn), rol tabanlı erişim kontrolü (RBAC), nitelik tabanlı erişim kontrolü (ABAC), nesne düzeyi yetkilendirme (IDOR / BOLA), sıfır güven mimarisi (Zero Trust Architecture).\n- **Yazılım Tedarik Zinciri ve Doğrulama / Supply Chain & Assurance:** Yazılım malzeme listesi (SBOM), tekrarlanabilir derlemeler (reproducible builds), kod olarak politika (Policy as Code), statik analiz (SAST), dinamik test (DAST), gizli anahtar yönetimi (secrets management), kuantum sonrası kriptografi (Post-Quantum Cryptography / PQC), kriptografik çeviklik (cryptographic agility).\n- **Güvenli Betik Yazımı / Secure Scripting:** Komut enjeksiyonu (OS command injection, `subprocess.run` ile `shell=False`), Bash sıkı modu (`set -euo pipefail`), değişken tırnaklama (variable quoting), güvenli geçici dosya (`mktemp`, `tempfile`), PowerShell `Invoke-Expression` riski, güvenli serileştirme (`json`, `yaml.safe_load`, `pickle` tehlikesi).",
+    "char_count": 1106
   }
 ]

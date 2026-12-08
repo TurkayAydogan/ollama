@@ -28,28 +28,43 @@ echo " SecScript-RAG — Ubuntu WSL Setup & Ollama Embedding Pipeline"
 echo " Team 17 | Base LLM: ${LLM_BASE_MODEL} | Embedder: ${EMBED_MODEL}"
 echo "================================================================"
 
-# 1. Verify Ollama is reachable
-if ! command -v ollama >/dev/null 2>&1; then
-    echo "[ERROR] 'ollama' CLI not found. Install Ollama first:" >&2
-    echo "        https://ollama.com/download/linux" >&2
-    exit 1
+# 1. Verify Ollama is reachable (works with both native WSL Ollama and Windows host Ollama)
+OLLAMA_CLI_AVAILABLE=0
+if command -v ollama >/dev/null 2>&1; then
+    OLLAMA_CLI_AVAILABLE=1
 fi
 
 if ! curl -fsS --max-time 5 "${OLLAMA_URL}/api/tags" >/dev/null 2>&1; then
-    echo "[INFO] Ollama daemon not responding at ${OLLAMA_URL}; starting 'ollama serve' in background..."
-    nohup ollama serve >/tmp/ollama_serve.log 2>&1 &
-    sleep 3
+    if [[ "$OLLAMA_CLI_AVAILABLE" -eq 1 ]]; then
+        echo "[INFO] Ollama daemon not responding at ${OLLAMA_URL}; starting 'ollama serve' in background..."
+        nohup ollama serve >/tmp/ollama_serve.log 2>&1 &
+        sleep 3
+    else
+        echo "[ERROR] Cannot reach Ollama at ${OLLAMA_URL} and 'ollama' CLI is not installed in WSL." >&2
+        echo "        Start Ollama on Windows/WSL or set OLLAMA_HOST=http://<host-ip>:11434" >&2
+        exit 1
+    fi
 fi
 
 # 2. Pull lightweight CPU-friendly models (no 27B / no Codex)
-echo "[1/4] Pulling lightweight CPU generator model: ${LLM_BASE_MODEL}"
-ollama pull "$LLM_BASE_MODEL"
+if [[ "$OLLAMA_CLI_AVAILABLE" -eq 1 ]]; then
+    echo "[1/4] Pulling lightweight CPU generator model: ${LLM_BASE_MODEL}"
+    ollama pull "$LLM_BASE_MODEL"
 
-echo "[2/4] Pulling embedding model: ${EMBED_MODEL}"
-ollama pull "$EMBED_MODEL"
+    echo "[2/4] Pulling embedding model: ${EMBED_MODEL}"
+    ollama pull "$EMBED_MODEL"
 
-echo "[3/4] Creating custom RAG-grounded Ollama model: secscript-rag"
-ollama create secscript-rag -f ./Modelfile
+    echo "[3/4] Creating custom RAG-grounded Ollama model: secscript-rag"
+    ollama create secscript-rag -f ./Modelfile
+else
+    echo "[1/4] Pulling ${LLM_BASE_MODEL} via Ollama HTTP API (${OLLAMA_URL})..."
+    curl -fsS "${OLLAMA_URL}/api/pull" -d "{\"name\":\"${LLM_BASE_MODEL}\",\"stream\":false}" >/dev/null
+
+    echo "[2/4] Pulling ${EMBED_MODEL} via Ollama HTTP API (${OLLAMA_URL})..."
+    curl -fsS "${OLLAMA_URL}/api/pull" -d "{\"name\":\"${EMBED_MODEL}\",\"stream\":false}" >/dev/null
+
+    echo "[3/4] Note: 'ollama' CLI not in WSL; run 'ollama create secscript-rag -f Modelfile' on host (fallback qwen2.5:3b is already active)."
+fi
 
 # 3. Create isolated Python virtual environment and install minimal CPU deps
 if [[ ! -d ".venv" ]]; then

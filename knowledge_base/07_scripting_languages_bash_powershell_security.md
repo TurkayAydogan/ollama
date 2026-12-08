@@ -23,8 +23,8 @@ IFS=$'\n\t'
 - `set -o pipefail`: ensure a pipeline fails if *any* stage fails, not just the rightmost command.
 - `IFS=$'\n\t'`: prevents unexpected word splitting on spaces.
 
-### 1.2 Always Double-Quote Variable Expansions & Use `--`
-Unquoted variables undergo **word splitting** and **pathname glob expansion (`*`, `?`, `[...]`)**, allowing spaces or metacharacters to inject unintended arguments or paths.
+### 1.2 Always Double-Quote Variable Expansions (Değişken Tırnaklama) & Use `--`
+Unquoted variables undergo **word splitting** (kelime bölünmesi) and **pathname glob expansion (`*`, `?`, `[...]`)** (joker karakter genişlemesi), allowing spaces or metacharacters to inject unintended arguments or paths. Bash betiklerinde değişkenleri her zaman çift tırnak (`"$var"`) içine almak ve seçeneklerden sonra `--` sonlandırıcısı kullanmak komut ve argüman enjeksiyonunu önlemek için zorunludur.
 
 ```bash
 # VULNERABLE: word splitting & argument injection if $user_file is "-rf /" or "a b.txt"

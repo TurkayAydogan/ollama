@@ -2,18 +2,18 @@
   "project": "SecScript-RAG (Team 17 — CENG472 Secure Coding & Scripting Languages)",
   "embed_model": "bge-m3",
   "embedding_dim": 1024,
-  "chunk_count": 241,
+  "chunk_count": 239,
   "chunk_target_chars": 1100,
   "chunk_overlap_chars": 180,
-  "cpu_only_indexed": false,
-  "embed_seconds": 203.71,
-  "chunks_per_sec": 1.18,
+  "cpu_only_indexed": true,
+  "embed_seconds": 162.23,
+  "chunks_per_sec": 1.47,
   "source_documents": [
     {
       "file": "01_ceng472_week1_security_mindset_sdlc.md",
-      "size_bytes": 48592,
-      "sha256": "acf488e7ea191b3d7c8b8adee625b34c46919359717b65340459153d70d934fb",
-      "chunk_count": 69
+      "size_bytes": 48686,
+      "sha256": "08a5bf05ae9583388bae6e4db5190d53cff537cc19c78c7d4d80fa9e3be6c245",
+      "chunk_count": 68
     },
     {
       "file": "02_ceng472_week2_threat_modeling_requirements.md",
@@ -47,16 +47,16 @@
     },
     {
       "file": "07_scripting_languages_bash_powershell_security.md",
-      "size_bytes": 7122,
-      "sha256": "6cef93b0059dd1fb95f9db532714fbd739830f50efa702d7cefdd8e7cc7ecea7",
-      "chunk_count": 9
+      "size_bytes": 7396,
+      "sha256": "1b22b9f474bb1d80f78ac544003905796b7c66ac13bff086bc4fc6c7c33c485c",
+      "chunk_count": 10
     },
     {
       "file": "08_secure_rag_prompt_injection_ollama_patterns.md",
       "size_bytes": 7796,
       "sha256": "50f9efb4701a90a16ae463404c10a1bfa008cd350e29225ce9e401b7636cd7b5",
-      "chunk_count": 11
+      "chunk_count": 9
     }
   ],
-  "saved_at_utc": "2026-12-08T10:38:32.891024+00:00"
+  "saved_at_utc": "2026-12-08T11:03:13.192508+00:00"
 }

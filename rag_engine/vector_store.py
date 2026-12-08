@@ -132,8 +132,30 @@ class HybridVectorStore:
 
         fused.sort(key=lambda item: item[0], reverse=True)
 
+        # Soft per-document diversity (max 2 chunks/file on first pass) so multi-topic
+        # queries retrieve evidence from all relevant documents rather than saturating one file.
+        selected: list[tuple[float, int]] = []
+        per_file_counts: Counter[str] = Counter()
+        max_per_file = 2 if top_k >= 4 else top_k
+
+        for rrf_score, idx in fused:
+            fname = self.chunks[idx]["source_file"]
+            if per_file_counts[fname] < max_per_file:
+                selected.append((rrf_score, idx))
+                per_file_counts[fname] += 1
+                if len(selected) >= top_k:
+                    break
+
+        if len(selected) < top_k:
+            chosen = {idx for _, idx in selected}
+            for rrf_score, idx in fused:
+                if idx not in chosen:
+                    selected.append((rrf_score, idx))
+                    if len(selected) >= top_k:
+                        break
+
         hits: list[RetrievalHit] = []
-        for rrf_score, idx in fused[:top_k]:
+        for rrf_score, idx in selected:
             c = self.chunks[idx]
             hits.append(
                 RetrievalHit(

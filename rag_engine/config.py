@@ -20,7 +20,7 @@ class RAGConfig:
 
     # Chunking parameters tuned for 3B CPU models + 8K context embedders
     chunk_target_chars: int = 1100
-    chunk_max_chars: int = 1500
+    chunk_max_chars: int = 1900
     chunk_overlap_chars: int = 180
 
     # Hybrid retrieval (Dense + BM25 via Reciprocal Rank Fusion)

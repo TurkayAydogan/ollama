@@ -76,7 +76,7 @@ def _split_large_block(body: str, max_chars: int, overlap_chars: int) -> list[st
 def chunk_markdown_file(
     file_path: Path,
     target_chars: int = 1100,
-    max_chars: int = 1500,
+    max_chars: int = 1900,
     overlap_chars: int = 180,
 ) -> list[Chunk]:
     """Parse a Markdown knowledge-base file into provenance-enriched semantic chunks."""
