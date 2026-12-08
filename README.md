@@ -5,7 +5,7 @@
 [![Ollama](https://img.shields.io/badge/Runtime-Ollama%20%2B%20Open%20WebUI-orange.svg)](#hızlı-başlangıç)
 [![CPU Ready](https://img.shields.io/badge/Hardware-CPU%20Optimized%20(3B)-informational.svg)](#model-seçimi-ve-mimari)
 
-**SecScript-RAG**, **CENG472 Secure Coding** ve **Scripting Languages** dersleri kapsamında **Takım 17** tarafından geliştirilen, tamamen yerel **CPU** üzerinde yüksek doğrulukla çalışmak üzere optimize edilmiş, **Ollama + Docker Open WebUI** ve **Ubuntu WSL** uyumlu bir **Retrieval-Augmented Generation (RAG)** sistemidir.
+**SecScript-RAG**, **CENG472 Secure Coding** ve **CENG367 Scripting Languages** dersleri kapsamında **Takım 17** tarafından geliştirilen, tamamen yerel **CPU** üzerinde yüksek doğrulukla çalışmak üzere optimize edilmiş, **Ollama + Docker Open WebUI** ve **Ubuntu WSL** uyumlu bir **Retrieval-Augmented Generation (RAG)** sistemidir.
 
 ---
 
@@ -14,14 +14,14 @@
 - **Üniversite / Bölüm:** Gazi Üniversitesi Mühendislik Fakültesi — Bilgisayar Mühendisliği Bölümü
 - **Ders Sorumlusu:** Dr. Öğr. Üyesi Uraz YAVANOĞLU
 - **Grup Numarası:** **Takım 17**
-- **Dersler:** Secure Coding (CENG472) & Scripting Languages
+- **Dersler:** CENG472 Secure Coding & CENG367 Scripting Languages
 - **Lisans:** [MIT License](LICENSE)
 
 | Ad Soyad | Öğrenci Numarası | Ders | Sorumluluk Alanı |
 | --- | --- | --- | --- |
-| **Türkay Aydoğan** *(Grup Temsilcisi)* | `23118080010` | Secure Coding | RAG Mimarisi, Ollama/Open WebUI Entegrasyonu, Güvenlik Kontrolleri |
-| **İsa Emir Yüksel** | `22118080043` | Secure Coding | CENG472 Ders Slaytları Kürasyonu, OWASP/CWE Bilgi Tabanı, Değerlendirme |
-| **İsmail İbiş** | `24118080006` | Scripting Languages | Python/Bash/PowerShell Güvenli Betik Rehberleri & WSL Otomasyonu |
+| **Türkay Aydoğan** *(Grup Temsilcisi)* | `23118080010` | CENG472 Secure Coding | RAG Mimarisi, Ollama/Open WebUI Entegrasyonu, Güvenlik Kontrolleri |
+| **İsa Emir Yüksel** | `22118080043` | CENG472 Secure Coding | CENG472 Ders Slaytları Kürasyonu, OWASP/CWE Bilgi Tabanı, Değerlendirme |
+| **İsmail İbiş** | `24118080006` | CENG367 Scripting Languages | Python/Bash/PowerShell Güvenli Betik Rehberleri & WSL Otomasyonu |
 
 ---
 

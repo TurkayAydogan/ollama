@@ -2,8 +2,8 @@
 
 > **Takım:** Takım 17 (Gazi Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü)  
 > **Ders Sorumlusu:** Dr. Öğr. Üyesi Uraz YAVANOĞLU  
-> **Dersler:** CENG472 Secure Coding & Scripting Languages  
-> **Üyeler:** Türkay Aydoğan (`23118080010` — Secure Coding) · İsa Emir Yüksel (`22118080043` — Secure Coding) · İsmail İbiş (`24118080006` — Scripting Languages)  
+> **Dersler:** CENG472 Secure Coding & CENG367 Scripting Languages  
+> **Üyeler:** Türkay Aydoğan (`23118080010` — CENG472 Secure Coding) · İsa Emir Yüksel (`22118080043` — CENG472 Secure Coding) · İsmail İbiş (`24118080006` — CENG367 Scripting Languages)  
 > **Lisans:** MIT License  
 
 ---
