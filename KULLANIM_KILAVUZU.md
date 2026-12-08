@@ -10,6 +10,7 @@
   `https://github.com/TurkayAydogan/ollama`
 - **Bilgisayarındaki Klasör:**  
   `C:\Users\kutay\OneDrive\Masaüstü\ollama`
+- **Ders Sorumlusu:** Dr. Öğr. Üyesi Uraz YAVANOĞLU
 - **Takım Bilgileri:** **Takım 17** — Türkay Aydoğan (`23118080010`, Secure Coding) · İsa Emir Yüksel (`22118080043`, Secure Coding) · İsmail İbiş (`24118080006`, Scripting Languages) · **Lisans:** MIT
 
 ### Klasördeki Dosyalar Ne İşe Yarar?

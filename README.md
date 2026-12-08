@@ -12,6 +12,7 @@
 ## Grup Bilgileri
 
 - **Üniversite / Bölüm:** Gazi Üniversitesi Mühendislik Fakültesi — Bilgisayar Mühendisliği Bölümü
+- **Ders Sorumlusu:** Dr. Öğr. Üyesi Uraz YAVANOĞLU
 - **Grup Numarası:** **Takım 17**
 - **Dersler:** Secure Coding (CENG472) & Scripting Languages
 - **Lisans:** [MIT License](LICENSE)

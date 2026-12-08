@@ -1,6 +1,7 @@
 # SecScript-RAG — Kurulum, Embedding ve Çalıştırma Rehberi (`HOW_TO_IMPLEMENT.md`)
 
 > **Takım:** Takım 17 (Gazi Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü)  
+> **Ders Sorumlusu:** Dr. Öğr. Üyesi Uraz YAVANOĞLU  
 > **Dersler:** CENG472 Secure Coding & Scripting Languages  
 > **Üyeler:** Türkay Aydoğan (`23118080010` — Secure Coding) · İsa Emir Yüksel (`22118080043` — Secure Coding) · İsmail İbiş (`24118080006` — Scripting Languages)  
 > **Lisans:** MIT License  
