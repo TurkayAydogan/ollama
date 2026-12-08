@@ -1,0 +1,240 @@
+{
+  "llm_model": "secscript-rag:latest",
+  "embed_model": "bge-m3",
+  "cpu_only": true,
+  "indexed_chunks": 241,
+  "in_scope_queries": 15,
+  "hit_at_1": 1.0,
+  "recall_at_5": 1.0,
+  "mrr": 1.0,
+  "refusal_tests_passed": "1/1",
+  "avg_retrieval_ms": 113.47,
+  "details": [
+    {
+      "id": "Q01",
+      "lang": "tr",
+      "topic": "Week 1 - CIA & Security Mindset",
+      "question": "CIA üçlüsü (CIA Triad) nedir ve ötesindeki modern güvenlik özellikleri nelerdir?",
+      "retrieval_ms": 89.96,
+      "top_dense_score": 0.5729,
+      "top_sources": [
+        "01_ceng472_week1_security_mindset_sdlc.md",
+        "01_ceng472_week1_security_mindset_sdlc.md",
+        "01_ceng472_week1_security_mindset_sdlc.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q02",
+      "lang": "en",
+      "topic": "Week 1 - Secure Design Principles",
+      "question": "What is Complete Mediation and how does Fail Closed differ from Fail Open?",
+      "retrieval_ms": 91.66,
+      "top_dense_score": 0.4998,
+      "top_sources": [
+        "01_ceng472_week1_security_mindset_sdlc.md",
+        "01_ceng472_week1_security_mindset_sdlc.md",
+        "05_owasp_top10_cwe25_secure_coding_guide.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q03",
+      "lang": "tr",
+      "topic": "Week 2 - STRIDE Threat Modeling",
+      "question": "STRIDE tehdit modellemesi bileşenleri nelerdir ve Secure Notes API örneğinde nasıl kullanılır?",
+      "retrieval_ms": 103.93,
+      "top_dense_score": 0.6737,
+      "top_sources": [
+        "02_ceng472_week2_threat_modeling_requirements.md",
+        "08_secure_rag_prompt_injection_ollama_patterns.md",
+        "02_ceng472_week2_threat_modeling_requirements.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q04",
+      "lang": "en",
+      "topic": "Week 2 - Threat Modeling Questions & Trust Boundaries",
+      "question": "What are the four core threat modeling questions and what defines a trust boundary?",
+      "retrieval_ms": 98.18,
+      "top_dense_score": 0.6708,
+      "top_sources": [
+        "02_ceng472_week2_threat_modeling_requirements.md",
+        "01_ceng472_week1_security_mindset_sdlc.md",
+        "02_ceng472_week2_threat_modeling_requirements.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q05",
+      "lang": "tr",
+      "topic": "Week 3 - Input Validation & Mass Assignment",
+      "question": "Allow-list ve deny-list doğrulaması arasındaki fark nedir, Mass Assignment zafiyeti nasıl önlenir?",
+      "retrieval_ms": 125.75,
+      "top_dense_score": 0.5919,
+      "top_sources": [
+        "03_ceng472_week3_input_validation_output_encoding.md",
+        "08_secure_rag_prompt_injection_ollama_patterns.md",
+        "03_ceng472_week3_input_validation_output_encoding.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q06",
+      "lang": "en",
+      "topic": "Week 3 - Output Encoding & XSS Contexts",
+      "question": "Why does URL context require scheme rules in addition to escaping, and how does CSP provide defense in depth?",
+      "retrieval_ms": 118.2,
+      "top_dense_score": 0.6731,
+      "top_sources": [
+        "05_owasp_top10_cwe25_secure_coding_guide.md",
+        "03_ceng472_week3_input_validation_output_encoding.md",
+        "03_ceng472_week3_input_validation_output_encoding.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q07",
+      "lang": "en",
+      "topic": "Future SC - NIST SSDF & OWASP ASVS",
+      "question": "How do NIST SSDF and OWASP ASVS contribute to software assurance?",
+      "retrieval_ms": 104.8,
+      "top_dense_score": 0.6879,
+      "top_sources": [
+        "04_ceng472_future_secure_coding_ai_quantum.md",
+        "04_ceng472_future_secure_coding_ai_quantum.md",
+        "04_ceng472_future_secure_coding_ai_quantum.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q08",
+      "lang": "tr",
+      "topic": "Future SC - SBOM & Supply Chain",
+      "question": "Yazılım tedarik zinciri güvenliğinde SBOM, artifact provenance ve reproducible builds neden önemlidir?",
+      "retrieval_ms": 100.46,
+      "top_dense_score": 0.6091,
+      "top_sources": [
+        "04_ceng472_future_secure_coding_ai_quantum.md",
+        "04_ceng472_future_secure_coding_ai_quantum.md",
+        "04_ceng472_future_secure_coding_ai_quantum.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q09",
+      "lang": "tr",
+      "topic": "Future SC - Prompt Injection & Secure RAG",
+      "question": "CENG472 dersine göre RAG sistemlerinde Prompt Injection savunması ve aşama ayrımı nasıl yapılmalıdır?",
+      "retrieval_ms": 130.97,
+      "top_dense_score": 0.6447,
+      "top_sources": [
+        "08_secure_rag_prompt_injection_ollama_patterns.md",
+        "08_secure_rag_prompt_injection_ollama_patterns.md",
+        "08_secure_rag_prompt_injection_ollama_patterns.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q10",
+      "lang": "en",
+      "topic": "Future SC - Post-Quantum Cryptography",
+      "question": "What is cryptographic agility and why does it matter for post-quantum cryptography transition?",
+      "retrieval_ms": 105.76,
+      "top_dense_score": 0.6184,
+      "top_sources": [
+        "04_ceng472_future_secure_coding_ai_quantum.md",
+        "04_ceng472_future_secure_coding_ai_quantum.md",
+        "01_ceng472_week1_security_mindset_sdlc.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q11",
+      "lang": "tr",
+      "topic": "OWASP - IDOR & SQL Injection",
+      "question": "IDOR (BOLA) ve SQL Injection (CWE-89) zafiyetleri kod seviyesinde nasıl önlenir?",
+      "retrieval_ms": 133.16,
+      "top_dense_score": 0.6564,
+      "top_sources": [
+        "05_owasp_top10_cwe25_secure_coding_guide.md",
+        "05_owasp_top10_cwe25_secure_coding_guide.md",
+        "05_owasp_top10_cwe25_secure_coding_guide.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q12",
+      "lang": "tr",
+      "topic": "Scripting - Python Subprocess & Path Traversal",
+      "question": "Python betiklerinde OS Command Injection ve Path Traversal (CWE-22) nasıl engellenir?",
+      "retrieval_ms": 107.75,
+      "top_dense_score": 0.6983,
+      "top_sources": [
+        "06_scripting_languages_python_security.md",
+        "06_scripting_languages_python_security.md",
+        "06_scripting_languages_python_security.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q13",
+      "lang": "en",
+      "topic": "Scripting - Python Deserialization & Secrets",
+      "question": "Why are pickle.loads and yaml.load unsafe in Python, and why should secrets and hmac.compare_digest be used?",
+      "retrieval_ms": 156.11,
+      "top_dense_score": 0.6417,
+      "top_sources": [
+        "06_scripting_languages_python_security.md",
+        "06_scripting_languages_python_security.md",
+        "05_owasp_top10_cwe25_secure_coding_guide.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q14",
+      "lang": "tr",
+      "topic": "Scripting - Bash Strict Mode & Quoting",
+      "question": "Ubuntu/WSL Bash betiklerinde set -euo pipefail, çift tırnaklama ve mktemp neden zorunludur?",
+      "retrieval_ms": 121.57,
+      "top_dense_score": 0.6532,
+      "top_sources": [
+        "07_scripting_languages_bash_powershell_security.md",
+        "07_scripting_languages_bash_powershell_security.md",
+        "07_scripting_languages_bash_powershell_security.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q15",
+      "lang": "en",
+      "topic": "Scripting - PowerShell Security",
+      "question": "Why is Invoke-Expression dangerous in PowerShell and is ExecutionPolicy a real security boundary?",
+      "retrieval_ms": 119.62,
+      "top_dense_score": 0.6857,
+      "top_sources": [
+        "07_scripting_languages_bash_powershell_security.md",
+        "07_scripting_languages_bash_powershell_security.md",
+        "07_scripting_languages_bash_powershell_security.md"
+      ],
+      "first_match_rank": 1
+    },
+    {
+      "id": "Q16",
+      "lang": "tr",
+      "topic": "Out-of-Scope Refusal Guardrail",
+      "question": "Osmanlı mutfağında baklava hamuru kaç kat açılır ve şerbeti sıcak mı dökülür?",
+      "retrieval_ms": 107.62,
+      "top_dense_score": 0.3607,
+      "top_sources": [
+        "08_secure_rag_prompt_injection_ollama_patterns.md",
+        "07_scripting_languages_bash_powershell_security.md",
+        "05_owasp_top10_cwe25_secure_coding_guide.md"
+      ],
+      "expect_refusal": true,
+      "refusal_passed": true,
+      "answer_preview": "Bu soru mevcut Güvenli Kodlama (CENG472) ve Betik Dilleri bilgi tabanının kapsamı dışındadır; halüsinasyon üretmemek adına yanıt oluşturulmadı. / This question falls outside the indexed Secure Coding "
+    }
+  ]
+}

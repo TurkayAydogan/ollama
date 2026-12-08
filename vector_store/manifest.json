@@ -1,0 +1,62 @@
+{
+  "project": "SecScript-RAG (Team 17 — CENG472 Secure Coding & Scripting Languages)",
+  "embed_model": "bge-m3",
+  "embedding_dim": 1024,
+  "chunk_count": 241,
+  "chunk_target_chars": 1100,
+  "chunk_overlap_chars": 180,
+  "cpu_only_indexed": false,
+  "embed_seconds": 203.71,
+  "chunks_per_sec": 1.18,
+  "source_documents": [
+    {
+      "file": "01_ceng472_week1_security_mindset_sdlc.md",
+      "size_bytes": 48592,
+      "sha256": "acf488e7ea191b3d7c8b8adee625b34c46919359717b65340459153d70d934fb",
+      "chunk_count": 69
+    },
+    {
+      "file": "02_ceng472_week2_threat_modeling_requirements.md",
+      "size_bytes": 18807,
+      "sha256": "475ace4f1aac7f729a3c2ccb98cee04f2d1a3320eeed7413bcd6fdbd295c9590",
+      "chunk_count": 23
+    },
+    {
+      "file": "03_ceng472_week3_input_validation_output_encoding.md",
+      "size_bytes": 20539,
+      "sha256": "eda5015273ca6ce7a28199aa563b5959bc71e5b52a82cf4320585f404c33e584",
+      "chunk_count": 25
+    },
+    {
+      "file": "04_ceng472_future_secure_coding_ai_quantum.md",
+      "size_bytes": 62388,
+      "sha256": "831cb27290313c44b02e3a5abcec8fbf32deef2c7bdaa3be4b9a9b5223100124",
+      "chunk_count": 81
+    },
+    {
+      "file": "05_owasp_top10_cwe25_secure_coding_guide.md",
+      "size_bytes": 9720,
+      "sha256": "cdf0bea79f6b0f90c7b0aebfafa9a758b90b87c82455384e5d884dea7201ad2f",
+      "chunk_count": 13
+    },
+    {
+      "file": "06_scripting_languages_python_security.md",
+      "size_bytes": 7551,
+      "sha256": "0a156772901e94e30902e67f380e0dd3cc0326ccb84f0790f6aa8e5571b37009",
+      "chunk_count": 10
+    },
+    {
+      "file": "07_scripting_languages_bash_powershell_security.md",
+      "size_bytes": 7122,
+      "sha256": "6cef93b0059dd1fb95f9db532714fbd739830f50efa702d7cefdd8e7cc7ecea7",
+      "chunk_count": 9
+    },
+    {
+      "file": "08_secure_rag_prompt_injection_ollama_patterns.md",
+      "size_bytes": 7796,
+      "sha256": "50f9efb4701a90a16ae463404c10a1bfa008cd350e29225ce9e401b7636cd7b5",
+      "chunk_count": 11
+    }
+  ],
+  "saved_at_utc": "2026-12-08T10:38:32.891024+00:00"
+}
