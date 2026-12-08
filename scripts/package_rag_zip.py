@@ -24,6 +24,7 @@ OUT_ZIP = ROOT / "rag.zip"
 
 INCLUDE_FILES = [
     "HOW_TO_IMPLEMENT.md",
+    "KULLANIM_KILAVUZU.md",
     "README.md",
     "LICENSE",
     "Modelfile",

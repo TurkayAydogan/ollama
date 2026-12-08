@@ -30,6 +30,7 @@
 | --- | --- |
 | [`rag.zip`](rag.zip) | **Ana Teslimat Arşivi** — İçinde `HOW_TO_IMPLEMENT.md`, temizlenmiş `knowledge_base/`, `Modelfile`, `rag_engine/`, önceden oluşturulmuş `vector_store/`, `setup_wsl.sh`, `docker-compose.yml` ve testler yer alır. |
 | [`HOW_TO_IMPLEMENT.md`](HOW_TO_IMPLEMENT.md) | **Detaylı Kurulum, Embedding ve Örnek Çalıştırma Rehberi** (Mevcut Docker Open WebUI + Ollama bağlantısı, Ubuntu WSL kurulumu ve gerçek CPU çalıştırma çıktıları). |
+| [`KULLANIM_KILAVUZU.md`](KULLANIM_KILAVUZU.md) | **Pratik Kullanım, Demo ve Sözlü Sunum Kılavuzu** (30 saniyede terminal/web çalıştırma adımları, hazır demo soruları, yeni slayt ekleme ve sık sorulan sorular). |
 | [`Modelfile`](Modelfile) | `qwen2.5:3b` tabanlı, 8K bağlamlı, düşük sıcaklık (`0.15`) ve Prompt Injection korumalı `secscript-rag` Ollama model tanımı. |
 | [`knowledge_base/`](knowledge_base/) | CENG472 ders slaytlarının tamamı (244 slayt) + OWASP Top 10/CWE Top 25 + Python/Bash/PowerShell güvenli betik rehberlerinden oluşan 8 yapılandırılmış Markdown dokümanı. |
 | [`rag_engine/`](rag_engine/) | CENG472 Slayt 62–63 ilkelerine göre aşamaları ayrıştırılmış, **Hibrit Dense + BM25 (RRF)** aramalı, Prompt Injection & SSRF & Path Traversal korumalı Python RAG motoru. |
