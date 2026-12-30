@@ -24,7 +24,7 @@ OUT_ZIP = ROOT / "rag.zip"
 
 INCLUDE_FILES = [
     "HOW_TO_IMPLEMENT.md",
-    "KULLANIM_KILAVUZU.md",
+    "USER_GUIDE.md",
     "README.md",
     "LICENSE",
     "Modelfile",
@@ -35,6 +35,9 @@ INCLUDE_FILES = [
 ]
 
 INCLUDE_DIRS = [
+    "audit_engine",
+    "web_ui",
+    "demo_examples",
     "knowledge_base",
     "rag_engine",
     "vector_store",

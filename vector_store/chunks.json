@@ -2149,5 +2149,86 @@
     "subsection": "",
     "text": "[Document: Secure Local RAG Architecture, Prompt Injection Defense & Ollama CPU Guide | Section: 4. Bilingual Secure Coding & Scripting Glossary (Türkçe ↔ English Retrieval Bridge)]\ns / WebAuthn), rol tabanlı erişim kontrolü (RBAC), nitelik tabanlı erişim kontrolü (ABAC), nesne düzeyi yetkilendirme (IDOR / BOLA), sıfır güven mimarisi (Zero Trust Architecture).\n- **Yazılım Tedarik Zinciri ve Doğrulama / Supply Chain & Assurance:** Yazılım malzeme listesi (SBOM), tekrarlanabilir derlemeler (reproducible builds), kod olarak politika (Policy as Code), statik analiz (SAST), dinamik test (DAST), gizli anahtar yönetimi (secrets management), kuantum sonrası kriptografi (Post-Quantum Cryptography / PQC), kriptografik çeviklik (cryptographic agility).\n- **Güvenli Betik Yazımı / Secure Scripting:** Komut enjeksiyonu (OS command injection, `subprocess.run` ile `shell=False`), Bash sıkı modu (`set -euo pipefail`), değişken tırnaklama (variable quoting), güvenli geçici dosya (`mktemp`, `tempfile`), PowerShell `Invoke-Expression` riski, güvenli serileştirme (`json`, `yaml.safe_load`, `pickle` tehlikesi).",
     "char_count": 1106
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#001",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "Overview",
+    "subsection": "",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: Overview]\n**Scope:** Focused defensive source-code auditing reference for the 8 core vulnerability classes prioritized in SecScript Security Auditor (`CWE-89`, `CWE-78`, `CWE-22`, `CWE-79`, `CWE-502`, `CWE-918`, `CWE-94`, `CWE-798`).\n\n---",
+    "char_count": 341
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#002",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-89 — SQL Injection",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-89 — SQL Injection | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nUntrusted user input (HTTP parameters, CLI args, function parameters from web handlers) is concatenated or formatted (`f\"...\"`, `+`, `%`, `.format()`, JS template literals `` `${x}` ``) directly into a SQL query string passed to `cursor.execute()`, `conn.execute()`, `session.execute(text(...))`, or `db.query()`.\n\n### Defensive Remediation\n- **Python:** Use DB-API parameterized queries with `?` or `%s` placeholders:\n  `cursor.execute(\"SELECT id, email FROM users WHERE username = ?\", (username,))`\n- **JavaScript/TypeScript:** Use bound parameters (`$1`, `?`):\n  `await db.query(\"SELECT id, email FROM users WHERE username = $1\", [username]);`\n- Never interpolate table/column identifiers without strict static allow-list mapping.\n\n---",
+    "char_count": 948
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#003",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-78 — OS Command Injection",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-78 — OS Command Injection | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nUntrusted input reaches shell-invoking APIs: `os.system()`, `os.popen()`, `subprocess.run(..., shell=True)`, `subprocess.Popen([\"sh\", \"-c\", ...])`, or Node.js `child_process.exec()` / `execSync()`.\n\n### Defensive Remediation\n- **Python:** Prefer native library APIs first. When an external process is unavoidable, pass an argument list with `shell=False`:\n  `subprocess.run([\"/usr/bin/ping\", \"-c\", \"1\", validated_host], shell=False, check=True)`\n- **JavaScript/TypeScript:** Use `execFile` or `spawn` with an argument array and `shell: false`.\n- Validate input characters against a strict allow-list regex before passing arguments.\n\n---",
+    "char_count": 853
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#004",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-22 — Path Traversal",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-22 — Path Traversal | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nUntrusted filenames or relative paths flow into `open()`, `Path(...).read_text()`, `send_file()`, `shutil.copy()`, or Node.js `fs.readFile()` without canonical base-directory confinement.\n\n### Defensive Remediation\n- **Python:** Resolve both base directory and target path, then verify containment:\n  `base = Path(STORAGE_DIR).resolve(); target = (base / filename).resolve(); assert target.is_relative_to(base)`\n- Strip directory components with `os.path.basename()` or `werkzeug.utils.secure_filename()` when only flat filenames are allowed.\n- **JavaScript/TypeScript:** Resolve via `path.resolve(baseDir, name)` and verify `resolved.startsWith(path.resolve(baseDir) + path.sep)`.\n\n---",
+    "char_count": 897
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#005",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-79 — Cross-Site Scripting (XSS)",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-79 — Cross-Site Scripting (XSS) | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nUntrusted input is interpolated directly into HTML responses (`f\"<div>{user_input}</div>\"`), Flask `render_template_string()`, `Markup()`, Django `mark_safe()`, Express `res.send(\"<h1>\" + x + \"</h1>\")`, or DOM sinks (`innerHTML`, `outerHTML`, `document.write`, `dangerouslySetInnerHTML`).\n\n### Defensive Remediation\n- **Python:** Render through auto-escaping template files (`render_template(\"view.html\", item=data)`) or escape explicitly with `html.escape(value, quote=True)`.\n- **JavaScript/TypeScript:** Use `element.textContent` instead of `innerHTML`; sanitize rich HTML strictly with DOMPurify and enforce a strong Content-Security-Policy (CSP).\n\n---",
+    "char_count": 879
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#006",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-502 — Unsafe Deserialization",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-502 — Unsafe Deserialization | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nUntrusted byte streams or payloads are passed to `pickle.loads()`, `pickle.load()`, `marshal.loads()`, `shelve.open()`, or `yaml.load(data)` without `SafeLoader`.\n\n### Defensive Remediation\n- Replace binary/object serializers with safe data-only formats such as `json.loads()` paired with strict schema validation (e.g., Pydantic).\n- For YAML, always use `yaml.safe_load(data)` or `yaml.load(data, Loader=yaml.SafeLoader)`.\n\n---",
+    "char_count": 648
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#007",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-918 — Server-Side Request Forgery (SSRF)",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-918 — Server-Side Request Forgery (SSRF) | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nUser-supplied URLs or hostnames reach server-side HTTP clients (`requests.get`, `urllib.request.urlopen`, `httpx.get`, `fetch`, `axios.get`) without scheme, host allow-list, and IP-range validation.\n\n### Defensive Remediation\n- Parse URLs with `urllib.parse.urlparse()` / `new URL()`.\n- Enforce `https` scheme and check the hostname against an explicit allow-list.\n- Resolve DNS and reject loopback (`127.0.0.0/8`, `::1`), RFC1918 private networks, and cloud metadata link-local addresses (`169.254.0.0/16`).\n\n---",
+    "char_count": 745
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#008",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-94 — Code Injection / Dangerous Eval",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-94 — Code Injection / Dangerous Eval | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nDynamic or untrusted expressions are passed to `eval()`, `exec()`, `compile()`, or JavaScript `eval()` / `new Function()`.\n\n### Defensive Remediation\n- Never pass user-controlled input to dynamic code evaluators.\n- Use `ast.literal_eval()` (Python) or `JSON.parse()` (JavaScript) for structured literal parsing, and explicit dictionary dispatch maps for selecting allowed operations.\n\n---",
+    "char_count": 616
+  },
+  {
+    "chunk_id": "09_cwe_static_audit_patterns#009",
+    "source_file": "09_cwe_static_audit_patterns.md",
+    "doc_title": "CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript)",
+    "section": "CWE-798 — Hardcoded Credentials & Secrets",
+    "subsection": "Source-to-Sink Pattern | Defensive Remediation",
+    "text": "[Document: CWE Static Code Auditing & Remediation Patterns (Python & JavaScript/TypeScript) | Section: CWE-798 — Hardcoded Credentials & Secrets | Topic: Source-to-Sink Pattern | Defensive Remediation]\n### Source-to-Sink Pattern\nAPI keys, passwords, JWT signing secrets, cloud access keys (`AKIA...`), GitHub tokens (`ghp_...`), or PEM private key blocks are committed as string literals in source code.\n\n### Defensive Remediation\n- Revoke and rotate any exposed credential immediately.\n- Load secrets exclusively at runtime via environment variables (`os.environ.get()`, `process.env`) or a dedicated secrets vault, and add `.env` files to `.gitignore`.",
+    "char_count": 654
   }
 ]

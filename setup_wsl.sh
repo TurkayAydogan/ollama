@@ -89,8 +89,8 @@ python3 -m rag_engine.ingest \
 
 echo ""
 echo "================================================================"
-echo " Setup complete! Try querying your local CPU RAG:"
+echo " Setup complete! Launch SecScript Security Auditor:"
 echo "   source .venv/bin/activate"
-echo "   python3 -m rag_engine.query -q \"STRIDE tehdit modellemesi nedir?\" --cpu-only"
-echo "   python3 -m rag_engine.query   # Interactive mode"
+echo "   python3 -m streamlit run web_ui/app.py --server.address 127.0.0.1 --server.port 8501"
+echo "   python3 -m audit_engine demo_examples/ --mode fast"
 echo "================================================================"

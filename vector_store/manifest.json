@@ -2,12 +2,12 @@
   "project": "SecScript-RAG (Team 17 — CENG472 Secure Coding & Scripting Languages)",
   "embed_model": "bge-m3",
   "embedding_dim": 1024,
-  "chunk_count": 239,
+  "chunk_count": 248,
   "chunk_target_chars": 1100,
   "chunk_overlap_chars": 180,
-  "cpu_only_indexed": true,
-  "embed_seconds": 162.23,
-  "chunks_per_sec": 1.47,
+  "cpu_only_indexed": false,
+  "embed_seconds": 11.86,
+  "chunks_per_sec": 20.9,
   "source_documents": [
     {
       "file": "01_ceng472_week1_security_mindset_sdlc.md",
@@ -56,7 +56,13 @@
       "size_bytes": 7796,
       "sha256": "50f9efb4701a90a16ae463404c10a1bfa008cd350e29225ce9e401b7636cd7b5",
       "chunk_count": 9
+    },
+    {
+      "file": "09_cwe_static_audit_patterns.md",
+      "size_bytes": 5337,
+      "sha256": "190e85281d40180b3ecf208089d2d68ada902f89858d996bfed285f5c4bcdb8f",
+      "chunk_count": 9
     }
   ],
-  "saved_at_utc": "2026-12-08T11:03:13.192508+00:00"
+  "saved_at_utc": "2026-12-30T16:13:07.541140+00:00"
 }
