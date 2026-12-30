@@ -25,11 +25,11 @@ It analyzes arbitrary, previously unseen source files and code directories **wit
 - **Courses:** CENG472 Secure Coding & CENG367 Scripting Languages
 - **License:** [MIT License](LICENSE)
 
-| Member | Student ID | Course | Primary Responsibilities |
-| --- | --- | --- | --- |
-| **Türkay Aydoğan** *(Group Representative)* | `23118080010` | CENG472 Secure Coding | Static Audit Engine (`audit_engine/`), Hybrid RAG & Ollama Integration, Web UI, Security Controls |
-| **İsa Emir Yüksel** | `22118080043` | CENG472 Secure Coding | CWE/OWASP Knowledge Base Curation (`knowledge_base/`), Labeled Evaluation & Test Suites (`evaluation/`) |
-| **İsmail İbiş** | `24118080006` | CENG367 Scripting Languages | Secure Scripting Guides (Python/Bash/PowerShell) & Cross-Platform Setup Automation (`setup_wsl.sh`, `setup_windows.ps1`) |
+| Member | Student ID | Course | Role & Primary Responsibilities | Contribution |
+| --- | --- | --- | --- | :---: |
+| **Türkay Aydoğan** *(Group Representative)* | `23118080010` | CENG472 Secure Coding | **RAG & Ollama** — Static Audit Engine (`audit_engine/`), Local Hybrid RAG & Ollama Integration, Independent Verifier, Security Controls | **55%** |
+| **İsa Emir Yüksel** | `22118080043` | CENG472 Secure Coding | **Data & Testing** — CWE/OWASP Knowledge Base Curation (`knowledge_base/`), Labeled Dev/Held-Out Evaluation & Test Suites (`evaluation/`, `tests/`) | **25%** |
+| **İsmail İbiş** | `24118080006` | CENG367 Scripting Languages | **Web UI** — Browser-Based Streamlit Web UI (`web_ui/app.py`), Interactive Audit Dashboard, Report Export & Setup Scripts | **20%** |
 
 ---
 
