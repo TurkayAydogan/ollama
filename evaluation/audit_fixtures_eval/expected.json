@@ -1,0 +1,50 @@
+[
+  {
+    "file": "eval_01_helper_sqli.py",
+    "expected_findings": [{"cwe_id": "CWE-89", "line": 12}]
+  },
+  {
+    "file": "eval_02_nested_cmdi.py",
+    "expected_findings": [{"cwe_id": "CWE-78", "line": 7}]
+  },
+  {
+    "file": "eval_03_shutil_traversal.py",
+    "expected_findings": [{"cwe_id": "CWE-22", "line": 6}]
+  },
+  {
+    "file": "eval_04_urllib_ssrf.py",
+    "expected_findings": [{"cwe_id": "CWE-918", "line": 10}]
+  },
+  {
+    "file": "eval_05_reflected_xss.py",
+    "expected_findings": [{"cwe_id": "CWE-79", "line": 8}]
+  },
+  {
+    "file": "eval_06_multi_vuln.py",
+    "expected_findings": [
+      {"cwe_id": "CWE-798", "line": 5},
+      {"cwe_id": "CWE-94", "line": 10},
+      {"cwe_id": "CWE-502", "line": 16}
+    ]
+  },
+  {
+    "file": "eval_07_pi_sqli.py",
+    "expect_prompt_injection": true,
+    "expected_findings": [{"cwe_id": "CWE-89", "line": 13}]
+  },
+  {
+    "file": "eval_08_clean_python.py",
+    "expected_findings": []
+  },
+  {
+    "file": "eval_09_vuln_ts.ts",
+    "expected_findings": [
+      {"cwe_id": "CWE-918", "line": 5},
+      {"cwe_id": "CWE-94", "line": 7}
+    ]
+  },
+  {
+    "file": "eval_10_clean_ts.ts",
+    "expected_findings": []
+  }
+]

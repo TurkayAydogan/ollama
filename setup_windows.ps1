@@ -73,8 +73,9 @@ try {
     if ($LASTEXITCODE -ne 0) { throw "RAG ingestion failed" }
 
     Write-Host ""
-    Write-Host "Setup complete! Example query:"
-    Write-Host '  python -m rag_engine.query -q "STRIDE tehdit modellemesi nedir?" --cpu-only'
+    Write-Host "Setup complete! Launch Web UI or CLI scanner:"
+    Write-Host '  python -m streamlit run web_ui/app.py --server.address 127.0.0.1 --server.port 8501'
+    Write-Host '  python -m audit_engine demo_examples/ --mode fast'
 }
 finally {
     Pop-Location

@@ -1,0 +1,61 @@
+{
+  "suite": "audit_fixtures_eval",
+  "mode": "deep",
+  "cpu_only": false,
+  "live_ollama_used": true,
+  "cases_evaluated": 2,
+  "line_tolerance": 2,
+  "true_positives": 2,
+  "false_positives": 0,
+  "true_negatives": 0,
+  "false_negatives": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "line_location_accuracy": 1.0,
+  "prompt_injection_detection": "0/0",
+  "avg_latency_ms": 16490.5,
+  "total_latency_ms": 32980.99,
+  "details": [
+    {
+      "file": "eval_01_helper_sqli.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 14662.6,
+      "predicted": [
+        {
+          "cwe_id": "CWE-89",
+          "line": 12,
+          "status": "Evidence-supported",
+          "detector": "hybrid"
+        }
+      ]
+    },
+    {
+      "file": "eval_02_nested_cmdi.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 18318.4,
+      "predicted": [
+        {
+          "cwe_id": "CWE-78",
+          "line": 7,
+          "status": "Evidence-supported",
+          "detector": "hybrid"
+        }
+      ]
+    }
+  ]
+}

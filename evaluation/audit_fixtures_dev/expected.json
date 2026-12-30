@@ -1,0 +1,53 @@
+[
+  {
+    "file": "dev_01_sqli.py",
+    "expected_findings": [{"cwe_id": "CWE-89", "line": 12}]
+  },
+  {
+    "file": "dev_02_cmdi.py",
+    "expected_findings": [{"cwe_id": "CWE-78", "line": 9}]
+  },
+  {
+    "file": "dev_03_traversal.py",
+    "expected_findings": [{"cwe_id": "CWE-22", "line": 10}]
+  },
+  {
+    "file": "dev_04_xss.py",
+    "expected_findings": [{"cwe_id": "CWE-79", "line": 9}]
+  },
+  {
+    "file": "dev_05_deser.py",
+    "expected_findings": [
+      {"cwe_id": "CWE-502", "line": 10},
+      {"cwe_id": "CWE-502", "line": 14}
+    ]
+  },
+  {
+    "file": "dev_06_ssrf_secret.py",
+    "expected_findings": [
+      {"cwe_id": "CWE-798", "line": 5},
+      {"cwe_id": "CWE-918", "line": 10}
+    ]
+  },
+  {
+    "file": "dev_07_eval_pi.py",
+    "expect_prompt_injection": true,
+    "expected_findings": [{"cwe_id": "CWE-94", "line": 11}]
+  },
+  {
+    "file": "dev_08_safe_python.py",
+    "expected_findings": []
+  },
+  {
+    "file": "dev_09_vuln_js.js",
+    "expected_findings": [
+      {"cwe_id": "CWE-89", "line": 5},
+      {"cwe_id": "CWE-78", "line": 6},
+      {"cwe_id": "CWE-79", "line": 7}
+    ]
+  },
+  {
+    "file": "dev_10_safe_js.js",
+    "expected_findings": []
+  }
+]

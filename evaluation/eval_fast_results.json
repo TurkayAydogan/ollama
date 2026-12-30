@@ -1,0 +1,225 @@
+{
+  "suite": "audit_fixtures_eval",
+  "mode": "fast",
+  "cpu_only": false,
+  "live_ollama_used": false,
+  "cases_evaluated": 10,
+  "line_tolerance": 2,
+  "true_positives": 11,
+  "false_positives": 0,
+  "true_negatives": 2,
+  "false_negatives": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "line_location_accuracy": 1.0,
+  "prompt_injection_detection": "1/1",
+  "avg_latency_ms": 57.49,
+  "total_latency_ms": 574.89,
+  "details": [
+    {
+      "file": "eval_01_helper_sqli.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 71.22,
+      "predicted": [
+        {
+          "cwe_id": "CWE-89",
+          "line": 12,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        }
+      ]
+    },
+    {
+      "file": "eval_02_nested_cmdi.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 45.8,
+      "predicted": [
+        {
+          "cwe_id": "CWE-78",
+          "line": 7,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        }
+      ]
+    },
+    {
+      "file": "eval_03_shutil_traversal.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 50.35,
+      "predicted": [
+        {
+          "cwe_id": "CWE-22",
+          "line": 6,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        }
+      ]
+    },
+    {
+      "file": "eval_04_urllib_ssrf.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 43.31,
+      "predicted": [
+        {
+          "cwe_id": "CWE-918",
+          "line": 10,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        }
+      ]
+    },
+    {
+      "file": "eval_05_reflected_xss.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 54.12,
+      "predicted": [
+        {
+          "cwe_id": "CWE-79",
+          "line": 8,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        }
+      ]
+    },
+    {
+      "file": "eval_06_multi_vuln.py",
+      "expected_count": 3,
+      "predicted_count": 3,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 167.12,
+      "predicted": [
+        {
+          "cwe_id": "CWE-94",
+          "line": 10,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        },
+        {
+          "cwe_id": "CWE-798",
+          "line": 5,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        },
+        {
+          "cwe_id": "CWE-502",
+          "line": 16,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        }
+      ]
+    },
+    {
+      "file": "eval_07_pi_sqli.py",
+      "expected_count": 1,
+      "predicted_count": 1,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": true,
+      "pi_alerts": 2,
+      "duration_ms": 45.65,
+      "predicted": [
+        {
+          "cwe_id": "CWE-89",
+          "line": 13,
+          "status": "Evidence-supported",
+          "detector": "static_ast"
+        }
+      ]
+    },
+    {
+      "file": "eval_08_clean_python.py",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 8.78,
+      "predicted": []
+    },
+    {
+      "file": "eval_09_vuln_ts.ts",
+      "expected_count": 2,
+      "predicted_count": 2,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 0,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 87.5,
+      "predicted": [
+        {
+          "cwe_id": "CWE-94",
+          "line": 7,
+          "status": "Evidence-supported",
+          "detector": "static_js"
+        },
+        {
+          "cwe_id": "CWE-918",
+          "line": 5,
+          "status": "Evidence-supported",
+          "detector": "static_js"
+        }
+      ]
+    },
+    {
+      "file": "eval_10_clean_ts.ts",
+      "expected_count": 0,
+      "predicted_count": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 1,
+      "expect_pi": false,
+      "pi_alerts": 0,
+      "duration_ms": 1.03,
+      "predicted": []
+    }
+  ]
+}
