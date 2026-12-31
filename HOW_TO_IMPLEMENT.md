@@ -57,7 +57,7 @@ ollama/
 ├── rag_engine/                  # Portable Hybrid Dense + BM25 RRF vector store, chunker, embedder, SSRF/path guards
 ├── knowledge_base/              # 9 curated Markdown security & CWE documents
 ├── vector_store/                # Pre-indexed 248-chunk bge-m3 portable vector store (ready to query immediately)
-├── demo_examples/               # 5 documented Python demo fixtures + PRESENTATION_GUIDE.md
+├── demo_examples/               # 5 self-contained Python demonstration fixtures
 ├── evaluation/                  # Separate dev & held-out labeled suites + Precision/Recall/F1 evaluator
 └── tests/                       # 32 automated unit, security, robustness, prompt injection, and Web UI tests
 ```

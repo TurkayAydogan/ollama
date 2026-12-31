@@ -60,7 +60,7 @@ flowchart TD
 | [`rag_engine/`](rag_engine/) | Lightweight local Ollama embedding client (`embedder.py`), zero-DB `numpy` Hybrid Dense + BM25 RRF vector store (`vector_store.py`), heading-aware chunker (`chunker.py`), indexer (`ingest.py`), and SSRF/path-traversal security controls (`security.py`). |
 | [`knowledge_base/`](knowledge_base/) | 9 curated Markdown documents covering CENG472 secure coding principles, OWASP Top 10 / CWE Top 25, Python/Bash/PowerShell security, and focused static audit patterns (`09_cwe_static_audit_patterns.md`) — **248 indexed chunks**. |
 | [`vector_store/`](vector_store/) | Pre-built portable 1024-dim `bge-m3` vector index (`embeddings.npz`, `chunks.json`, SHA-256 `manifest.json`). |
-| [`demo_examples/`](demo_examples/) | 5 documented demonstration fixtures and walkthrough guide ([`demo_examples/PRESENTATION_GUIDE.md`](demo_examples/PRESENTATION_GUIDE.md)). |
+| [`demo_examples/`](demo_examples/) | 5 self-contained Python demonstration fixtures covering single-vuln, multi-vuln, safe code, and prompt injection scenarios. |
 | [`evaluation/`](evaluation/) | Separate development (`audit_fixtures_dev/`) and held-out evaluation (`audit_fixtures_eval/`) labeled suites with automated Precision/Recall/F1 measurement (`run_audit_eval.py`). |
 | [`tests/`](tests/) | 32 automated unit, security, robustness, prompt injection, RAG, and Streamlit Web UI integration tests. |
 | [`HOW_TO_IMPLEMENT.md`](HOW_TO_IMPLEMENT.md) | Detailed installation, Ollama/WSL embedding tutorial, and verification guide. |
@@ -179,7 +179,7 @@ python evaluation/run_audit_eval.py --suite evaluation/audit_fixtures_eval --mod
 
 ## Reproducing the Demonstration
 
-Five self-contained demonstration fixtures and step-by-step walkthrough instructions are included in [`demo_examples/PRESENTATION_GUIDE.md`](demo_examples/PRESENTATION_GUIDE.md):
+Five self-contained demonstration fixtures are included in [`demo_examples/`](demo_examples/) (see [`USER_GUIDE.md`](USER_GUIDE.md) for walkthrough instructions):
 1. [`demo_examples/01_sqli_vulnerable.py`](demo_examples/01_sqli_vulnerable.py) — SQL Injection (`CWE-89`)
 2. [`demo_examples/02_command_injection_vulnerable.py`](demo_examples/02_command_injection_vulnerable.py) — OS Command Injection (`CWE-78`)
 3. [`demo_examples/03_safe_python_example.py`](demo_examples/03_safe_python_example.py) — Properly Hardened Safe Python (`0 findings / CLEAN`)

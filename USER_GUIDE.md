@@ -51,7 +51,7 @@ Open **`http://127.0.0.1:8501`** in your browser.
 
 ## 3. Walkthrough Using the 5 Included Demo Fixtures (`demo_examples/`)
 
-You can test the application immediately using the 5 sample files in `demo_examples/` (see [`demo_examples/PRESENTATION_GUIDE.md`](demo_examples/PRESENTATION_GUIDE.md) for full details):
+You can test the application immediately using the 5 sample files in `demo_examples/`:
 
 1. **`demo_examples/01_sqli_vulnerable.py`** — Detects **SQL Injection (`CWE-89`)** at Line 15 with source-to-sink evidence, CWE-89 RAG references, and a parameterized query fix.
 2. **`demo_examples/02_command_injection_vulnerable.py`** — Detects **OS Command Injection (`CWE-78`)** at Line 12 (`subprocess.check_output(..., shell=True)`).
